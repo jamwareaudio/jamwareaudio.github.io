@@ -64,16 +64,10 @@
       </div>
     </div>
     <p class="lede">
-      Ever forgotten what each knob on your MIDI controller does? Or
-      wondered what knob 8 is mapped to in device mode? Even on a controller
-      with a display (like the Launch Control XL MK3 or Push), you often only
-      find out what a knob does once you move it.
+      Ever forgotten what each knob on your MIDI controller does? Even with a display, you often only find out once you move it.
     </p>
     <p class="lede">
-      MidiMirror was made to fix that. It has layout templates that copy the
-      look of your MIDI controller, with every knob, fader and button in the
-      same place. Put MidiMirror on a screen above your controller and you
-      always know what each knob does, anywhere in your Live set.
+      MidiMirror draws your controller on screen, every knob, fader and button in the same place. Put it on a screen above your controller and you always know what each knob does.
     </p>
     <div class="btn-row">
       <a class="btn gumroad-button" href="https://jamwareaudio.gumroad.com/l/midimirror">Get it on</a>
@@ -159,18 +153,12 @@
             <div class="panel-body">
               <div class="prose">
                 <p>
-                  The controller keeps the Live script it came with and behaves
-                  exactly as it does without MidiMirror. MidiMirror runs beside
-                  it and shows what every control is doing, with names and values
-                  read from Live.
+                  The controller keeps the Live script it came with. MidiMirror runs beside it and shows what every control is doing, with names and values read from Live.
                 </p>
               </div>
               <ul class="features">
                 <li>Nothing to map or learn.</li>
-                <li>Follows the controller's mode button (Device, Volume, Pan,
-                  Sends) and its Session and Drum pad modes. A custom or user
-                  mode on the hardware greys out, because MidiMirror cannot read
-                  it.</li>
+                <li>Follows the controller's mode button (Device, Volume, Pan, Sends) and its Session and Drum pad modes. A custom mode on the hardware greys out.</li>
                 <li>The Drop works: one click on its button, or <strong>⌃⌥D</strong>
                   from anywhere, even with Live in front.</li>
                 <li>You cannot change what a control does. The factory script
@@ -195,9 +183,7 @@
             <div class="panel-body">
               <div class="prose">
                 <p>
-                  MidiMirror's own Remote Script drives the controller. You pick
-                  a mapping, or build your own, and the panel shows what every
-                  control does.
+                  MidiMirror's own Remote Script drives the controller. You pick a mapping, or build your own.
                 </p>
               </div>
               <ul class="features">
@@ -269,14 +255,7 @@
                 <li><strong>JamWare.</strong> The panel becomes the front panel
                   of Chordinator or MutationStation (below).</li>
               </ul>
-              <div class="prose" style="margin-top:18px">
-                <p>
-                  Two layer keys put one knob row on the selected track's sends,
-                  or on the Utility, Pitch, EQ and Auto Filter every track
-                  carries, without leaving the mode. The master fader stays on
-                  the selected track's volume in every mode.
-                </p>
-              </div>
+              
             </div>
           </div>
         </div>
@@ -290,12 +269,9 @@
       <div class="panel-body">
         <div class="prose story">
           <p>
-            <strong>Save a knob layout for each device.</strong> Found the
-            right setup for a device, like Live's Analog or a plugin like Diva,
-            Serum or a TB-303? Maybe you want the filter cutoff always on knob
-            1 and the ADSR on the faders. Save it, and MidiMirror remembers that
-            order for the device, so each parameter lands in the same place
-            every time.
+            <strong>Save a knob layout for each device.</strong> Want the filter cutoff
+            always on knob 1 and the ADSR on the faders? Save it, and each
+            parameter of that device lands in the same place every time.
           </p>
           <p>
 The layout belongs to the <em>device</em>, so the order you chose for Diva comes back on every Diva, in every project. Use <strong>Swap order</strong> to drag knobs onto each other until the row is how you want it, then press the button to save it. A <strong>Forget</strong> button on a saved device goes back to Live's own order.
@@ -373,11 +349,7 @@ The layout belongs to the <em>device</em>, so the order you chose for Diva comes
         </figure>
         <div class="prose story">
           <p>
-            The <strong>Controller</strong> tab shows the controller in use,
-            and from there you can open a second controller in its own window,
-            edit the deck, or make an editable copy of a factory controller so
-            the original stays as it is. Every controller you have opened is
-            listed underneath, to reopen or forget.
+            The <strong>Controller</strong> tab shows the controller in use, and lets you open a second one in its own window, edit the deck, or make an editable copy of a factory controller.
           </p>
         </div>
         <figure class="zoom">
@@ -436,14 +408,9 @@ The layout belongs to the <em>device</em>, so the order you chose for Diva comes
             keyboard.
           </p>
           <p>
-            <strong>Or let an AI build it.</strong> Say in a sentence what you
+            <strong>Or let an AI build it.</strong> Say what you
             want, like "transport on the bottom row, sends on the top knobs".
-            Press <strong>Build with AI</strong> on Configure ▸ Mapping and
-            MidiMirror copies a full description of your controller and
-            everything it can control. Paste that into the AI assistant you
-            already use (ChatGPT, Claude, Gemini), then paste its answer back.
-            MidiMirror checks it, refuses anything that does not exist, and
-            saves it as a new mapping you can edit like any other. MidiMirror doesn't send anything itself, and there's no account or key to set up.
+            Press <strong>Build with AI</strong> on Configure ▸ Mapping, paste the copied description into the AI assistant you already use, then paste its answer back. MidiMirror refuses anything that does not exist and saves the rest as a new mapping. It sends nothing itself, and there is no account or key to set up.
           </p>
           <p>
             <strong>Teach it any controller.</strong> Press
@@ -453,10 +420,7 @@ The layout belongs to the <em>device</em>, so the order you chose for Diva comes
           </p>
           <p>
             <strong>Generate a Remote Script</strong> for a controller you built
-            or changed. Give it a name and MidiMirror writes a real Remote
-            Script into Live's User Library, so it appears in Live's Control
-            Surface list as its own entry, with everything you built in it. The
-            controllers above already have theirs and skip this step.
+            or changed. Give it a name and MidiMirror writes a real Remote Script into Live's User Library, listed in Live's Control Surface list under that name.
           </p>
         </div>
         <figure class="zoom">
@@ -525,11 +489,7 @@ While a drop is stored, each control shows an orange mark where it will return t
       <div class="panel-body">
         <div class="prose story">
           <p>
-            Run two controllers at once, each in its own Control Surface slot
-            in Live with its own generated script, and you get <strong>two
-            windows, one per controller</strong>, side by side. Each draws its
-            own hardware, keeps its own saved setups, layout and modes, and
-            listens only to its own MIDI.
+            Run two controllers at once and you get <strong>two windows, one per controller</strong>, side by side. Each draws its own hardware, keeps its own layout and modes, and listens only to its own MIDI.
           </p>
           <p>
 Move either window and its place is remembered, per controller and per screen. A window opens when its controller shows up in Live and closes when it goes, without a restart.
@@ -584,15 +544,8 @@ It follows whichever app you clicked into last. The app's groups take whole colu
             reply back. It becomes a saved mapping, and anything the reply
             invents is refused.
           </li>
-          <li>
-            <strong>Mappings move between controllers.</strong> Any saved
-            mapping loads onto any controller, and lands only the controls that
-            controller has.
-          </li>
-          <li>
-            <strong>Two controllers, two windows,</strong> each drawing its
-            own hardware.
-          </li>
+          
+          
           <li>
             <strong>Undo, saved setups, and a "This setup" page</strong> that
             lists every control in every mode, what it does and the note or CC

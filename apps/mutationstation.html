@@ -107,10 +107,10 @@
 I built MutationStation because I wasn't happy with the mutation tools in Live's piano roll, and because most sequencers won't let you lock some notes and mutate only the rest.
 </p>
           <p>
-The lock works the way it does on an Elektron. Click a note to lock it and nothing touches it, while everything around it can still move. Each mutation device also works on its own, so you can re-roll only the accents, or only the octave jumps.
+The lock works the way it does on an Elektron. Click a note to lock it and nothing touches it, while everything around it can still move. Each mutation device works on its own, so you can re-roll only the accents.
 </p>
           <p>
-<strong>Auto-Lock</strong> picks the notes to lock for you. By default it looks at how often a note repeats, where it falls in the bar, its accent and its length. You can also have it rank by one thing only, like downbeats or long notes.
+<strong>Auto-Lock</strong> picks the notes to lock for you, by how often a note repeats, where it falls in the bar, its accent and its length.
 </p>
           <p>
 <strong>Or mark a range.</strong> Drag across part of the piano roll and only the notes inside it can change. Esc clears it.
@@ -177,16 +177,16 @@ The Algo menu. The Adaptive ones only show up when Adaptive is on.
         </div>
         <div class="prose story">
           <p>
-<strong>Phrase Length and End Bias.</strong> In house and techno a sequence often plays the same for a few bars, then does something different just before it comes round again. These two controls, under Scale, let MutationStation write sequences like that.
+<strong>Phrase Length and End Bias.</strong> In house and techno a sequence often repeats, then changes just before it comes round again. These two controls, under Scale, write sequences like that.
 </p>
           <p>
 <strong>Phrase Length</strong> cuts the loop into phrases of 1, 2, 4 or 8 bars and sets which part of each one can change: all of it, the last bar or the last beat. Two bars with Last beat gives you a two-bar sequence with a new ending each time.
 </p>
           <p>
-<strong>End Bias</strong> works on the odds instead. The last notes of each phrase get more likely to change and the rest less likely. Turn it up and the start of the sequence mostly stays put while the end keeps moving.
+<strong>End Bias</strong> works on the odds instead: the last notes of each phrase become more likely to change and the rest less likely.
 </p>
           <p>
-You can also vary only every 2nd or 4th phrase, or give one device its own length, like a melody that changes every 2 bars over accents that change every bar.
+You can also vary only every 2nd or 4th phrase, or give one device its own length.
 </p>
         </div>
         <div class="prose story">
@@ -235,7 +235,7 @@ Octave, accent and slide, each with its own lock.
 <strong>↓ Rhythm Import</strong> takes the timing of the clip selected in Live and puts it in the roll as one line on the root note. Then mutate the pitches over it.
 </p>
           <p>
-<strong>It works on audio clips too.</strong> MutationStation reads the sample from disk and finds the hits itself, and how hard each hit is becomes its velocity.
+<strong>It works on audio clips too.</strong> MutationStation finds the hits itself, and how hard each one is becomes its velocity.
 </p>
           <p>
 <strong>&asymp; Similar to Live</strong> sorts the Pattern list by how close each pattern is to the clip Live is showing.
@@ -276,20 +276,6 @@ Octave, accent and slide, each with its own lock.
 <strong>Choose what the dice may change.</strong> The &#9662; beside each device's dice lists its controls. Untick one and no dice touches it, Randomize included.
 </li>
           <li>
-            <strong>Extend Loop.</strong> Double or quadruple the loop and let
-            each extra bar drift from the first, with its own amount for pitch,
-            octave, duration, accent and slide.
-          </li>
-          <li>
-            <strong>Phrase Length and End Bias.</strong> Split the loop into
-            phrases and let the changes land at the end of each one, the way
-            house and techno sequences usually vary. Each device can have its own
-            length too.
-          </li>
-          <li>
-<strong>Keep Original.</strong> It runs last, after every other panel, and gives each unlocked note a chance to go back to how it started. Some of the original sequence survives heavy mutation without locking anything.
-</li>
-          <li>
             <strong>A real piano roll.</strong> Draw, drag, resize and set
             velocity. A Snapshots strip keeps every take you generate so you can
             go back to one you liked, and <strong>+ Snapshot</strong> saves one
@@ -300,15 +286,6 @@ Octave, accent and slide, each with its own lock.
           <li>
 <strong>Copy and paste between the apps.</strong> Notes you copy here paste into Chordinator and PhraseMaker, and theirs paste here.
 </li>
-          <li>
-            <strong>Presets and Find Similar Rhythm.</strong> Save sequences and
-            knob settings, and search your saved sequences for ones with a
-            similar groove to the one on screen.
-          </li>
-          <li>
-            <strong>50 factory 303-style sequences</strong> come with the app,
-            kept apart from your own library.
-          </li>
           <li>
 <strong>Modulation lanes for Live.</strong> Draw up to eight per-step lanes, each moving one parameter on the selected device as smooth 14-bit automation. Play them live, or press <strong>Send to Live</strong> to make a new Session clip with the notes and the modulation as clip envelopes. One-click presets draw a curve across three parameters at once, and you can save your own. Modulation record works the other way. Arm a lane, move a knob in Live, and the lane draws your move.
 </li>
@@ -321,22 +298,6 @@ Octave, accent and slide, each with its own lock.
             nothing was armed. <strong>Chord In</strong> and
             <strong>Root In</strong> read the same port, so a played chord or
             note transposes the sequence live.
-          </li>
-          <li>
-            <strong>Follow your DAW's clock, or run on your own.</strong> Pick
-            the port your DAW sends MIDI clock on and the app follows its tempo
-            and position. Pick Internal and it plays by itself.
-          </li>
-          <li>
-<strong>An Info box like Live's, and the manual in the app.</strong> The Info box describes whatever the mouse is over, from LCD menus to pitch algorithms.
-</li>
-          <li>
-            <strong>Randomise can set a device's Length and Bias too,</strong>
-            each on a 50% chance, and always to an even length. Each device has
-            its own <strong>&#9860;</strong> to pick new settings for that
-            device only, and a re-roll key to reshuffle its dice. Mutated notes
-            get a soft outline in the roll instead of a new colour, so the fill
-            still shows velocity.
           </li>
           <li>And more. See the manual for the full list.</li>
         </ul>

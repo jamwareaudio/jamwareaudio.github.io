@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>JamWare Audio - Music tools built for Ableton Live</title>
+<meta name="description" content="Auto-save for Ableton Live. It saves your set whenever you pause and keeps every earlier version, so a crash costs you minutes, not the session." />
+<link rel="icon" href="../assets/favicon.svg" />
+
+<!-- Social cards. Pasting a link to this site into a DM, a forum or a post
+     previewed as a blank box before 2026-08-13, which is most of how anything
+     gets shared. og:image must be an absolute URL: several scrapers do not
+     resolve relative ones, and the fallback when they fail is nothing at all.
+     If the site ever moves off https://jamwareaudio.com/ these five URLs move with it. -->
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="JamWare Audio" />
+<meta property="og:title" content="JamWare Set Backup · JamWare Audio" />
+<meta property="og:description" content="Auto-save for Ableton Live. It saves your set whenever you pause and keeps every earlier version, so a crash costs you minutes, not the session." />
+<meta property="og:url" content="https://jamwareaudio.com/apps/set-backup.html" />
+<meta property="og:image" content="https://jamwareaudio.com/assets/icons/set-backup-1024.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="JamWare Set Backup · JamWare Audio" />
+<meta name="twitter:description" content="Auto-save for Ableton Live. It saves your set whenever you pause and keeps every earlier version, so a crash costs you minutes, not the session." />
+<meta name="twitter:image" content="https://jamwareaudio.com/assets/icons/set-backup-1024.png" />
+<link rel="stylesheet" href="../styles.css?v=1791227927" />
+<style>:root { --accent: #A8322A; }</style>
+</head>
+<body>
+
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../index.html">
+      <img src="../assets/logo.svg" alt="" width="40" height="22" />
+      <span class="wordmark">JamWare Audio</span>
+    </a>
+    <label class="hero-lcd" aria-hidden="false">
+        <select id="siteAppSelect" class="hero-lcd-select" aria-label="Select an app" onchange="if(this.value){ location.href=this.value; }">
+          <option value="" selected>-Select-</option>
+          <option value="/apps/mutationstation.html">MutationStation</option>
+          <option value="/apps/phrasemaker.html">PhraseMaker</option>
+          <option value="/apps/chordinator.html">Chordinator</option>
+          <option value="/apps/spectrl.html">Spectrl</option>
+          <option value="/apps/midimirror.html">MidiMirror</option>
+          <option value="/apps/touchxy.html">TouchXY</option>
+        </select>
+      </label>
+    <nav class="site-nav">
+      <!-- Bundles hidden 2026-09-23: every app is free / pay what you want, so a bundle saves nothing. Restore with the #bundles section. <a href="../index.html#bundles">Bundles</a> -->
+      <a href="../index.html#about">About</a>
+      <a href="mailto:jamwareaudio@gmail.com">Support</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ⚠ DRAFT, NOT LINKED FROM ANYWHERE YET (2026-10-07). Written the night set
+     backup became a download of its own, before it had saved a set in a
+     running Live. Publish it, and add it to the selector above and to
+     index.html, only after the user has tried it (root handoff.md). The
+     Gumroad permalink below does not exist yet either. -->
+<main>
+  <section class="product-hero wrap">
+    <a class="back" href="../index.html#products">← All products</a>
+    <div class="row">
+      <img class="icon" src="../assets/icons/set-backup-1024.png" alt="JamWare Set Backup icon" />
+      <div>
+        <h1 class="engraved">Set Backup</h1>
+        <p class="tagline">Auto-save for Ableton Live, with every version kept.</p>
+      </div>
+    </div>
+    <p class="lede">
+Live crashes, and its recovery doesn't always bring your set back. Set Backup saves the set for you whenever you pause and keeps every earlier version, so a crash costs you a few minutes at most.
+</p>
+    <div class="btn-row">
+      <a class="btn gumroad-button" href="https://jamwareaudio.gumroad.com/l/setbackup">Get it on</a>
+    </div>
+    <p class="manage-note">Free, with no licence key.</p>
+  </section>
+
+  <section class="section wrap">
+    <div class="panel">
+      <h2 class="panel-head">How it works</h2>
+      <div class="panel-body">
+        <div class="prose story">
+          <p>
+It saves with Live's own Save, the same as choosing File &gt; Save Live Set yourself. It only saves after you've changed something, and only once you've stopped for a few seconds, so it never lands in the middle of a drag. Every 5 minutes at most, or every 2, 10 or 15.
+</p>
+          <p>
+Each save is also copied to a backups folder. Everything from the last two days is kept, then one version an hour for two weeks, then one a day. Live's own Backup folder keeps ten.
+</p>
+          <p>
+To go back, pick a time under <strong>Restore a backup</strong>. A copy of that version opens next to your set, in its project folder, so its samples load. Your set itself isn't touched.
+</p>
+          <p>
+A set you have never saved is left alone. Save it once and auto-save takes over.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section wrap">
+    <div class="panel">
+      <h2 class="panel-head">Features</h2>
+      <div class="panel-body">
+        <ul class="features cols">
+          <li>
+<strong>Saves when you pause.</strong> After a change, once you've stopped for three seconds, at most every 2, 5, 10 or 15 minutes.
+</li>
+          <li>
+<strong>Every version kept.</strong> Your own saves are kept too, whether or not auto-save is on.
+</li>
+          <li>
+<strong>Restore without overwriting.</strong> A restored version opens as a copy beside the set.
+</li>
+          <li>
+<strong>No setup in Live.</strong> No Control Surface, no MIDI port. It reads which set is open from Live itself.
+</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="panel-grid">
+        <div class="panel">
+          <h2 class="panel-head">Requirements</h2>
+          <div class="panel-body">
+            <div class="prose">
+              <p>macOS 11 or later, and Ableton Live 12.</p>
+              <p>
+It needs Accessibility permission, because it presses Save in Live's menu. macOS asks for it the first time you turn auto-save on.
+</p>
+              <p>
+<strong>Intel Macs:</strong> untested, should work.
+</p>
+              <p>
+Signed and notarised for macOS.
+</p>
+            </div>
+          </div>
+        </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© 2026 JamWare Audio</span>
+    <a href="mailto:jamwareaudio@gmail.com">Support</a>
+    <a href="https://jamwareaudio.gumroad.com">Gumroad</a>
+    <span class="spacer legend">Built for Ableton Live · MIDI map mode works in any DAW</span>
+  </div>
+</footer>
+
+<!-- Gumroad overlay checkout — the buy button above carries .gumroad-button, and
+     this script turns it into a modal over this page instead of a navigation.
+     The full reasoning, and the launch-day check it still needs, are in the
+     matching comment at the foot of ../index.html. Falls back to a plain link
+     if the script does not load. -->
+<!-- Buttons start `visibility: hidden` in styles.css (see the GUMROAD OVERLAY
+     GUARD comment there) so the "GET IT ON" text can't paint before
+     gumroad-bundle.js appends its .logo-full wordmark span a beat later. This
+     watches for that append and reveals the button in one paint once it's
+     there -- or after a fixed timeout if gumroad.js is blocked/slow, so an
+     ad-blocked visitor still gets a working (if logo-less) button rather than
+     a permanently invisible one. Must run before the gumroad.js tag below so
+     the observer is attached before gumroad-bundle.js has a chance to mutate
+     anything. Ported from ../index.html 2026-08-17 after this page's own buy
+     button was found stuck invisible forever -- this script only ever lived
+     on the homepage, so app pages had no path to .gr-ready at all. -->
+<noscript><style>a.btn.gumroad-button { visibility: visible !important; }</style></noscript>
+<script>
+(function () {
+  var btns = Array.prototype.slice.call(document.querySelectorAll('a.btn.gumroad-button'));
+  if (!btns.length) return;
+  var revealed = false;
+  function reveal() {
+    if (revealed) return;
+    revealed = true;
+    observers.forEach(function (o) { o.disconnect(); });
+    btns.forEach(function (b) { b.classList.add('gr-ready'); });
+  }
+  var observers = btns.map(function (b) {
+    var o = new MutationObserver(function () {
+      if (b.querySelector('.logo-full')) reveal();
+    });
+    o.observe(b, { childList: true });
+    return o;
+  });
+  setTimeout(reveal, 1500);
+})();
+</script>
+<script src="https://gumroad.com/js/gumroad.js"></script>
+
+<script src="../assets/site-header.js?v=1786974636"></script>
+<script src="../assets/panel-grid.js?v=1"></script>
+</body>
+</html>
