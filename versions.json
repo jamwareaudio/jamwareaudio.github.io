@@ -13,6 +13,7 @@
     "version": "1.6.0"
   },
   "phrasemaker": {
-    "version": "1.1.0"
+    "version": "1.1.1",
+    "notes": "Fixed: with chords in and no rhythm yet, every algorithm now writes a phrase, and an Arp on a Step plays at once."
   }
 }
